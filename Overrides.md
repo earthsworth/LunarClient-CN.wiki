@@ -1,5 +1,6 @@
-您也有权用您自己的版本覆盖我们版本的某些第三方模组。这可以通过将修改后的jar文件放入%USER_PROFILE%/.lunarclient/offline/multiver/overrides/来完成。您也可以通过单击登月客户端启动器“关于”选项卡中的“覆盖”按钮来访问此目录。
+## 官方对Overrides的解释
 
+您也有权用您自己的版本覆盖我们版本的某些第三方模组。这可以通过将修改后的jar文件放入%USER_PROFILE%/.lunarclient/offline/multiver/overrides/来完成。您也可以通过单击登月客户端启动器“关于”选项卡中的“覆盖”按钮来访问此目录。
 
 修改后的 jar 文件的名称必须与要覆盖的文件相同。例如，要在 Minecraft 1.8 上覆盖 ReplayMod，您的 jar 文件必须命名为ReplayMod_v1_8.jar。月球客户端不扫描此文件夹;只会加载完全匹配。Lunar Client 使用的所有 jar 文件都可以在 ~/.lunarclient/offline/multiver/ 中找到。可以覆盖的 jar 文件遵循<Mod Name>_<Version>.jar格式。jar 名称的更多示例：Forge_v1_8.jar、ReplayMod_v1_8.jar等。
 
