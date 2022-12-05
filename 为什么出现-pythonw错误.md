@@ -1,6 +1,12 @@
 > 不要再问这个问题了!
 
-如图所示,出现这样的问题（原因：找不到qtruntime）
+## 关于某些LowIQ
+
+我做这个东西肯定是给你准备运行环境的，不会让你自己去下载的，你自己不用bat启动来说我不给你环境...
+
+##解决办法
+
+如图所示,出现这样的问题
 
 ![如图所示](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/pythonw.png)
 
