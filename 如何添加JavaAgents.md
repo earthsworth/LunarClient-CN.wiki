@@ -1,0 +1,12 @@
+## 关于LowIQ
+
+不是让你解压, 是直接让你把jar放进去
+
+## 方法
+
+> 不是Forge/Fabric Mod!
+
+1. 打开./resources/javaagents文件夹
+2. 把jar放到里边
+3. 启动游戏
+4. 如果有一个弹窗(v2.11.2-fix16+)提示javaagent添加成功, 可以去修改参数, 然后点击确定启动游戏即可
