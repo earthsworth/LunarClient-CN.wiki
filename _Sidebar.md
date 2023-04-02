@@ -1,1 +1,1 @@
-More infos on 732616583! Dont forgot sub to [CubeWhy](https://space.bilibili.com/1106744676) on bilibili!
+Don't forgot sub to [CubeWhy](https://space.bilibili.com/1106744676) on bilibili!
