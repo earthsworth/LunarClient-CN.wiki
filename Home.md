@@ -1,3 +1,5 @@
+> LunarCN Help by xiangrikui -> [Click here](https://lunarcn.top/help)
+
 Welcome to the LunarClient-CN wiki!
 
 You can see how to fix LowIQ bugs here
