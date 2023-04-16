@@ -16,5 +16,5 @@
 > 点击文字加入，不要找这些群的群主询问客户端问题
 
 1. [莓利坚 | Aberica | 神权 (Lstaff)](https://jq.qq.com/?_wv=1027&k=AYCHbwvE)
-2. [hypixel 游戏交流 hyt (ZYF)](https://jq.qq.com/?_wv=1027&k=flnSKogQ]
+2. [hypixel 游戏交流 hyt (ZYF)](https://jq.qq.com/?_wv=1027&k=flnSKogQ)
 3. [白描&骑士快乐一家人 (白描)](https://jq.qq.com/?_wv=1027&k=F38jAVP7)
