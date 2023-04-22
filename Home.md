@@ -10,6 +10,8 @@ You can see how to fix LowIQ bugs here
 
 ### 常用链接
 
-[下载LunarCN](https://lunarcn.top)
+[下载LunarCN(官网)](https://lunarcn.top)
+
+[下载LunarCN(GitHub)](https://github.com/CubeWhyMC/LunarClient-CN/releases/)
 
 [FAQ](https://github.com/CubeWhyMC/LunarClient-CN/wiki/FAQ%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
