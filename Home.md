@@ -12,4 +12,4 @@ You can see how to fix LowIQ bugs here
 
 [下载LunarCN](https://lunarcn.top)
 
-[FAQ](https://github.com/CubeWhyMC/LunarClient-CN/wiki/常见问题FAQ)
+[FAQ](https://github.com/CubeWhyMC/LunarClient-CN/wiki/FAQ%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
