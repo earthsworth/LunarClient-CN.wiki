@@ -1,4 +1,4 @@
-> 不要再问这个问题了!
+> 此问题不会在[next-gen](https://github.com/CubeWhy/LunarClient-CN/tree/next-gen)版本中出现
 
 ## 关于某些LowIQ
 
