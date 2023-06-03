@@ -6,4 +6,4 @@ Lunar Client官网:[lunarclient.com](https://lunarclient.com)
 
 Lunar CN官网:[lunarcn.top](https://lunarcn.top)
 
-帮助文档(by 向日葵): [lunarcn.top/faq](https://lunarcn.top/help)
+帮助文档(by 向日葵): [lunarcn.top/help](https://lunarcn.top/help)
