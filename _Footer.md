@@ -1,1 +1,1 @@
-Sub to [CubeWhy](https://space.bilibili.com/1106744676) on bilibili!
+lunarcn
