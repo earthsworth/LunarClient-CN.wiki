@@ -1,1 +1,1 @@
-Don't forgot sub to [CubeWhy](https://space.bilibili.com/1106744676) on bilibili!
+bilibili [CubeWhy](https://space.bilibili.com/1106744676)
