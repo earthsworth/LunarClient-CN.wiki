@@ -8,3 +8,12 @@
 
 请注意，我们无法保证以这种方式加载的任何替代 mod 文件的兼容性，尽管在使用此功能时不会故意禁用任何功能。
 
+## 人话
+
+> 来自[issues#8](https://github.com/CubeWhy/LunarClient-CN/issues/8)
+
+在美丽的 %USER_PROFILE%/.lunarclient/offline/multiver/overrides/ 目录下，可以放自己的 Mod。
+
+理论上应该要在版本里选 Forge 选项，但是说了可以加 Forge_v1_8.jar 是不是意味着可以手动给某些版本安装 Forge？
+
+放进去的 Mod 格式应该是：Mod 名称+_+v1_+Minecraft 版本号+.jar，像是 ReplayMod_v1_8.jar 就是一个很好的例子
