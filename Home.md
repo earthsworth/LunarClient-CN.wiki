@@ -1,5 +1,3 @@
-> LunarCN Help by xiangrikui -> [Click here](https://lunarcn.top/help)
-
 Welcome to the LunarClient-CN wiki!
 
 电脑版点击右侧Pages查看目录
