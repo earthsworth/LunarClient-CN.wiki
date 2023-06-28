@@ -6,7 +6,7 @@
 
 1. 打开%userprofile%/.cubewhy/lunarcn/javaagents
 2. 在这个文件夹里边添加JavaAgents即可(jar拓展名)
-3. 如果你想修改参数, 可以打开`config.json` (位于配置文件文件夹根目录) 然后修改`java-agent`这个键值, 格式为`"agent_name": "args"'`
+3. 如果你想修改参数, 可以打开`config.json` (位于配置文件文件夹根目录) 然后修改`java-agent`这个键值, 格式为`"agent_name": "args"`
 
 ## 方法(旧版本)
 
