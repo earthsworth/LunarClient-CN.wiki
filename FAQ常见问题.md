@@ -10,6 +10,10 @@ A: 没有后门，源码就在这里（LowIQ看不见可以[点击这里快速�
 
 ## Q: 可以加载Mod吗
 
-A: LunarCN开放了JavaAgents添加的途径，如果你想添加mods，可以把[WeaveLoader](https://github.com/Weave-MC/Weave-Loader)当成一个JavaAgent加入LunarCN，然后按照WeaveLoader的教程配置mods即可（不是forge或fabric mod，需要你自己写）
+> 需要next-gen b2及以上版本
 
-PS: 这个ModLoader并不由lunarcn-dev开发，如果出现了问题请前往[WeaveLoader Issues](https://github.com/Weave-MC/Weave-Loader/issues)开一个议题(在这个仓库开会直接关闭)
+A: 我们制作了ModLoader，把mod文件放入%userprofile%/.cubewhy/lunarcn/mods即可
+
+如果你想从weave迁移，请把weave mod中的`weave.mod.json`修改为`lunarcn.mod.json`
+
+不支持forge/fabric mod，以后也不会支持
