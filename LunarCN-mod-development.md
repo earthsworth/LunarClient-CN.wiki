@@ -1,5 +1,7 @@
 > If something wrong, please create a [issue](https://github.com/CubeWhyMC/LunarClient-CN/issues) to help us improve this page
 
+The example mod -> [LunarMod-Example](https://github.com/CubeWhyMC/LunarMod-Example)
+
 ## Notify to developers
 
 This is not a Java tutorial or a Mixin tutorial, you need to understand basic knowledge about Java and Mixin
