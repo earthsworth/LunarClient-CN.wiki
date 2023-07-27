@@ -15,7 +15,7 @@
 
 在我的群里发布fizzxclient官网，结果使用了上线啦，还说自己懒得写html [此处并没有认为上线啦这个网站做错了，只是指出fujo的无能]
 
-[此人的fizzxclient网站](https://fizzxclient.mysxl.cn)
+[此人的fizzxclient网站](https://fizzxclient.mysxl.cn) (已关闭)
 
 [此人的中国ember网站](https://cecweb.mysxl.cn)
 
