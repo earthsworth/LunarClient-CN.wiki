@@ -15,6 +15,12 @@ This is not a Java tutorial or a Mixin tutorial, you need to understand basic kn
 
 1. Access Writer (need finish LunarGradle develop)
 
+## About LunarGradle
+
+I will publish LunarGradle to Gradle Plugin Portal
+
+Source: [here](https://github.com/CubeWhyMC/LunarGradle)
+
 ## Setup workspace
 
 1. Create a project using Gradle build tool (dsl: groovy)
@@ -24,6 +30,23 @@ This is not a Java tutorial or a Mixin tutorial, you need to understand basic kn
 5. Add `id 'com.github.weave-mc.weave-gradle' version 'bcf6ab0279'` in block plugins
 6. Add [Minecraft block](#minecraft-block)
 7. Sync project
+
+## Download LunarCN Loader online
+
+> Anytimes repo.lunarcn.top will down, if muskf forget renew it
+
+Put codes into build.gradle
+
+```groovy
+repository {
+    // If lunarcn.top is down, replace it to lunarclient.top or badlion.top
+    maven { url = "https://repo.lunarcn.top/repository/maven-public" }
+}
+
+dependencies {
+   implementation("org.cubewhy.lunarcn:LunarCnLauncher:build4-pre1-20230730.101506-1")
+}
+```
 
 ### Plugins repo
 
