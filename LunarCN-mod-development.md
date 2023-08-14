@@ -44,7 +44,7 @@ repository {
 }
 
 dependencies {
-   implementation("org.cubewhy.lunarcn:LunarCnLauncher:build4-pre1-20230730.101506-1")
+   compileOnly "org.cubewhy.lunarcn:LunarCnLauncher:build4-pre1-20230730.101506-1"
 }
 ```
 
