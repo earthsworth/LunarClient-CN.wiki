@@ -35,6 +35,8 @@ Source: [here](https://github.com/CubeWhyMC/LunarGradle)
 
 > Anytimes repo.lunarcn.top will down, if muskf forget renew it
 
+Not applicable to the new version
+
 Put codes into build.gradle
 
 ```groovy
