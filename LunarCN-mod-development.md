@@ -135,7 +135,7 @@ src/main/resources/example.mixins.json
   "required": true,
   "minVersion": "0.8.5",
   "package": "org.example.mixins", // Mixin package
-  "compatibilityLevel": "JAVA_8", // LunarCN Compile with Java17
+  "compatibilityLevel": "JAVA_8",
   "mixins": [
     "MixinMinecraft" // Mixins you have
   ]
