@@ -14,7 +14,7 @@ LunarCN完全免费开源, 可以二改(请遵循GPLv3)
 
 ### 常用链接
 
-[下载LunarCN(官网)](https://lunarcn.top)
+[下载LunarCN(官网)](https://lunarclient.top)
 
 [下载LunarCN(GitHub)](https://github.com/CubeWhyMC/LunarClient-CN/releases/)
 
