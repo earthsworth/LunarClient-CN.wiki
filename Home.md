@@ -10,7 +10,7 @@ Welcome to the LunarClient-CN wiki!
 
 全饰品与本项目无任何关系
 
-LunarCN完全免费开源, 可以二改
+LunarCN完全免费开源, 可以二改(请遵循GPLv3)
 
 ### 常用链接
 
