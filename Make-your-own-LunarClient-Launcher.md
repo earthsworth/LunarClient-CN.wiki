@@ -1,6 +1,6 @@
 ## Setup API
 
-See [api/wiki](https://github.com/CubeWhyMC/api/wiki)
+See [website/wiki](https://github.com/CubeWhyMC/website/wiki)
 
 ## Get source
 
