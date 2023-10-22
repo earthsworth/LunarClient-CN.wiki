@@ -33,22 +33,10 @@ Source: [here](https://github.com/CubeWhyMC/LunarGradle)
 
 ## Download LunarCN Loader online
 
-> Anytimes repo.lunarcn.top will down, if muskf forget renew it
+> Anytimes repo.lunarcn.top will down, if muskf forget renew it 
 
-Not applicable to the new version
+Today is 2023/10/22, muskf ran away :(
 
-Put codes into build.gradle
-
-```groovy
-repository {
-    // If lunarcn.top is down, replace it to lunarclient.top or badlion.top
-    maven { url = "https://repo.lunarcn.top/repository/maven-public" }
-}
-
-dependencies {
-   compileOnly "org.cubewhy.lunarcn:LunarCnLauncher:build4-pre1-20230730.101506-1"
-}
-```
 
 ### Plugins repo
 
@@ -89,8 +77,8 @@ src/main/resources/lunarcn.mod.json
   "entrypoints": [
     "com.example.ModEntry" // Entry points
   ],
-  "hooks": [
-    "com.example.hook.HookMinecraft" // Hooks
+  "hookPackage": [
+    "com.example.hooks" // Hook Class
   ]
 }
 ```
@@ -109,8 +97,28 @@ import org.cubewhy.lunarcn.loader.api.ModInitializer;
 
 public class ModEntry implements ModInitializer {
     @Override
-    public void preInit() {
+    public void onCrash(@NotNull CrashReport crashReport) {
+        System.out.println("OOPS, game crashed, LOG = " + crashReport.getFile().getPath());
+    }
+
+    @Override
+    public void onInit() {
+        System.out.println("Lunar init!");
+    }
+
+    @Override
+    public void onPreInit() {
         System.out.println("Init mod!");
+    }
+
+    @Override
+    public void onStart() {
+        System.out.println("Game started!");
+    }
+
+    @Override
+    public void onStop() {
+        System.out.println("See you again");
     }
 }
 ```
@@ -201,11 +209,13 @@ package org.example.hooks;
 
 import org.cubewhy.lunarcn.loader.api.Hook;
 import org.jetbrains.annotations.NotNull;
+import org.cubewhy.lunarcn.loader.api.SubscribeHook;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.Type;
 import org.objectweb.asm.tree.ClassNode;
 import org.objectweb.asm.tree.MethodInsnNode;
 
+@SubscribeHook // 1.3+ uses subscribeHook to register a hook
 public class HookMinecraft extends Hook {
 
     public HookMinecraft() {
