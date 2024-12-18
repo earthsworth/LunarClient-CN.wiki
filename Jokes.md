@@ -77,29 +77,3 @@
 Fujo的客户端推出了付费制，结果是pvp功能收费，原版功能免费，还发布公告让人买，结果没人买 [该聊天记录不完整，而且有点iq其实都能看出来Fujo不会写端，那个物业烦为何把群给fujo我就不明白了]
 
 ![image1](https://s3.bmp.ovh/imgs/2023/04/06/0cc229a80c2269b5.jpg)
-
-## zzx
-
-> 1k关注了来我这骂我, 造谣 [此人已经道歉，而且与fujo无关，fizzxclient也与此人无关]
-
-### 授权转载证据
-
-![授权转载1](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/co-video1.png)
-
-![授权转载2](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/co-video2.png)
-
-### 乐子的所作所为
-
-![1k关注骂人](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/1k-sub.png)
-
-![无言以对](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/he-cant-say-to-me-anything.png)
-
-![神权](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/same-user.png)
-
-![如果没lunarcn呢](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/if-i-dont-born-lunarcn.png)
-
-![无言以对*2](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/why-i-cant-say-lol.png)
-
-![骂人被禁言](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/if-i-say-nothing.png)
-
-![跑路](https://github.com/chenmy1903/LunarClient-CN/raw/master/help/scam-no-lunarcn.png)
