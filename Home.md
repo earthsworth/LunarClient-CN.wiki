@@ -12,3 +12,8 @@ Welcome to the LunarClient-CN wiki!
 
 LunarCN完全免费开源, 可以二改(请遵循GPLv3)
 
+### 已弃用
+
+正常的Wiki 请看celestial wiki
+
+这里会存档一些fun facts
